@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Moyosore Ayomide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">MA<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="projects.html" class="nav__link">Projects</a></li>
+        <li><a href="planner.html" class="nav__link">Planner</a></li>
+        <li><a href="contact.html" class="nav__link active">Contact</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-hero__eyebrow">Let's connect</span>
+        <h1 class="page-hero__title">Get in <em>Touch</em></h1>
+      </div>
+    </section>
+
+    <section class="contact-section container" data-aos>
+      <div class="contact-info">
+        <h2>I'd love to hear <em>from you</em></h2>
+        <p>Whether you have a collaboration idea, a question about my work, or just want to connect — reach out using the form or the details below.</p>
+        <ul class="contact-details">
+          <li>
+            <span class="contact-details__icon">✉️</span>
+            <a href="mailto:moyosorehikmat@gmail.com">moyosorehikmat@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-details__icon">📞</span>
+            <a href="tel:09067255927">09067255927</a>
+          </li>
+          <li>
+            <span class="contact-details__icon">🎓</span>
+            <span>MIVA Open University, Nigeria</span>
+          </li>
+        </ul>
+        <div class="contact-info__availability">
+          <span class="status-dot"></span>
+          Available for collaborations & internships
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="cf-name">Full Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your full name" autocomplete="name" />
+          <span class="form-error" id="err-name"></span>
+        </div>
+        <div class="form-group">
+          <label for="cf-email">Email Address</label>
+          <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email" />
+          <span class="form-error" id="err-email"></span>
+        </div>
+        <div class="form-group">
+          <label for="cf-phone">Phone Number</label>
+          <input type="tel" id="cf-phone" name="phone" placeholder="Digits only, e.g. 08012345678" autocomplete="tel" />
+          <span class="form-error" id="err-phone"></span>
+        </div>
+        <div class="form-group">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Write your message here…"></textarea>
+          <span class="form-error" id="err-message"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        <div class="form-success" id="formSuccess">
+          ✅ Message sent! I'll get back to you soon.
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <span class="nav__logo">MA<span>.</span></span>
+      <p>© 2025 Moyosore Ayomide · MIVA Open University · COS 106</p>
+      <div class="footer__links">
+        <a href="mailto:moyosorehikmat@gmail.com">Email</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

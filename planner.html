@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Planner | Moyosore Ayomide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">MA<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="projects.html" class="nav__link">Projects</a></li>
+        <li><a href="planner.html" class="nav__link active">Planner</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-hero__eyebrow">Stay organized</span>
+        <h1 class="page-hero__title">Academic <em>Planner</em></h1>
+      </div>
+    </section>
+
+    <section class="planner-section container">
+
+      <!-- Stats bar -->
+      <div class="planner-stats" id="plannerStats">
+        <div class="planner-stat">
+          <span class="planner-stat__num" id="statTotal">0</span>
+          <span class="planner-stat__label">Total</span>
+        </div>
+        <div class="planner-stat">
+          <span class="planner-stat__num" id="statDone">0</span>
+          <span class="planner-stat__label">Completed</span>
+        </div>
+        <div class="planner-stat">
+          <span class="planner-stat__num" id="statPending">0</span>
+          <span class="planner-stat__label">Pending</span>
+        </div>
+        <div class="planner-stat planner-stat--bar">
+          <div class="planner-progress-bg">
+            <div class="planner-progress-fill" id="progressFill"></div>
+          </div>
+          <span class="planner-stat__label" id="progressLabel">0% done</span>
+        </div>
+      </div>
+
+      <!-- Add task form -->
+      <div class="planner-add" id="plannerAddForm">
+        <input type="text" id="taskInput" class="planner-input" placeholder="Add a new task… e.g. Study Chapter 5 of COS 106" />
+        <select id="taskPriority" class="planner-select">
+          <option value="high">🔴 High</option>
+          <option value="medium" selected>🟡 Medium</option>
+          <option value="low">🟢 Low</option>
+        </select>
+        <input type="date" id="taskDue" class="planner-date" />
+        <button class="btn btn--primary" id="addTaskBtn">Add Task</button>
+      </div>
+
+      <!-- Filter bar -->
+      <div class="planner-filters">
+        <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="done">Completed</button>
+      </div>
+
+      <!-- Task list -->
+      <ul class="task-list" id="taskList">
+        <!-- Tasks rendered by JS -->
+      </ul>
+
+      <p class="planner-empty" id="emptyMsg">No tasks yet — add one above to get started.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <span class="nav__logo">MA<span>.</span></span>
+      <p>© 2025 Moyosore Ayomide · MIVA Open University · COS 106</p>
+      <div class="footer__links">
+        <a href="mailto:moyosorehikmat@gmail.com">Email</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

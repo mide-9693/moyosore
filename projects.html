@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Moyosore Ayomide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">MA<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="projects.html" class="nav__link active">Projects</a></li>
+        <li><a href="planner.html" class="nav__link">Planner</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-hero__eyebrow">What I've built</span>
+        <h1 class="page-hero__title">My <em>Projects</em></h1>
+      </div>
+    </section>
+
+    <section class="projects-grid container" data-aos>
+
+      <!-- Project 1 -->
+      <article class="project-card">
+        <div class="project-card__img">
+          <img src="https://placehold.co/600x340/050d1a/00d4ff?text=Network+Scanner" alt="Network Scanner Tool" />
+          <span class="project-card__tag">Python · Networking</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Network Port Scanner</h3>
+          <p>A Python-based command-line tool that scans a target host for open ports using socket programming. Outputs a clean report of open/closed services to help identify potential attack surfaces during security assessments.</p>
+          <div class="project-card__stack">
+            <span>Python</span>
+            <span>Socket</span>
+            <span>CLI</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--primary btn--sm">View Demo</a>
+            <a href="#" class="btn btn--ghost btn--sm">GitHub Repo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <div class="project-card__img">
+          <img src="https://placehold.co/600x340/0a1628/00d4ff?text=Phishing+Awareness+Page" alt="Phishing Awareness Page" />
+          <span class="project-card__tag">HTML · CSS · JS</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Phishing Awareness Landing Page</h3>
+          <p>A simulated phishing-awareness campaign page designed to educate users on recognizing suspicious emails and links. Includes interactive quizzes, red-flag indicators, and safe-browsing tips — built entirely with HTML, CSS, and vanilla JavaScript.</p>
+          <div class="project-card__stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--primary btn--sm">View Demo</a>
+            <a href="#" class="btn btn--ghost btn--sm">GitHub Repo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <div class="project-card__img">
+          <img src="https://placehold.co/600x340/050d1a/00d4ff?text=Password+Strength+Checker" alt="Password Strength Checker" />
+          <span class="project-card__tag">JavaScript · Security</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Password Strength Checker</h3>
+          <p>A real-time web app that evaluates password strength based on entropy, common patterns, and character diversity. Provides instant feedback and suggestions — demonstrating DOM manipulation, regex, and event-driven programming in JavaScript.</p>
+          <div class="project-card__stack">
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--primary btn--sm">View Demo</a>
+            <a href="#" class="btn btn--ghost btn--sm">GitHub Repo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 (bonus) -->
+      <article class="project-card">
+        <div class="project-card__img">
+          <img src="https://placehold.co/600x340/0a1628/00d4ff?text=Incident+Response+Tracker" alt="Incident Response Tracker" />
+          <span class="project-card__tag">JavaScript · UX</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Incident Response Tracker</h3>
+          <p>A browser-based tool for logging, categorizing, and tracking cybersecurity incidents. Supports status tagging (Open / In Progress / Resolved), priority levels, and a clean filterable table — no backend required.</p>
+          <div class="project-card__stack">
+            <span>JavaScript</span>
+            <span>LocalStorage</span>
+            <span>CSS Grid</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--primary btn--sm">View Demo</a>
+            <a href="#" class="btn btn--ghost btn--sm">GitHub Repo</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <span class="nav__logo">MA<span>.</span></span>
+      <p>© 2025 Moyosore Ayomide · MIVA Open University · COS 106</p>
+      <div class="footer__links">
+        <a href="mailto:moyosorehikmat@gmail.com">Email</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
